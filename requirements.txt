@@ -1,0 +1,9 @@
+fastapi;
+uvicorn;
+sqlalchemy;
+psycopg2-binary;
+neo4j;
+python-dotenv;
+passlib[bcrypt];
+pyjwt;  
+python-jose;
